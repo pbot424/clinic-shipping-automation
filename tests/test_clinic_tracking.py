@@ -1,6 +1,5 @@
 """Offline post-print tracking tests. Never access the installed FedEx client."""
 
-import json
 from pathlib import Path
 import queue
 import tempfile
